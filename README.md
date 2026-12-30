@@ -1,6 +1,10 @@
 # IPCheck
 
+**简体中文** | [English](README.en.md)
+
 **一键检测** IP详细信息 IP纯净(置信度) DNS信息等 为透明安全可审查的检测需求而生。适用于 **PHP 8.1+** IP 环境与纯净度检测站 可自部署在虚拟主机中。
+
+> **立即体验：[https://ips.gay](https://ips.gay)**
 
 ## 运行要求
 - PHP 8.1+（启用 `curl` 扩展，出站强制 HTTPS + TLS 1.3 严格校验）
@@ -24,7 +28,7 @@ location ~* /(\.htaccess|README\.md)$ {
 ```
 
 ## 离线数据库与在线数据源
-本开源包不包含第三方离线数据库，下载与放置说明详见 `data/README.md`。不放置任何离线库时，后端仍可通过在线数据源正常运行。
+本开源包不包含第三方离线数据库，下载与放置说明详见 [data/README.md](data/README.md)。不放置任何离线库时，后端仍可通过在线数据源正常运行。
 
 ### 在线数据源（运行时调用）
 - 地理位置 / 双栈 IP 探测：`https://api.ip.sb`（`/geoip/{ip}`、`api-ipv4.ip.sb`、`api-ipv6.ip.sb`）
