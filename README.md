@@ -1,6 +1,6 @@
 # IPCheck
 
-零依赖、零数据库的 **PHP 8.1+** IP 环境与纯净度检测站（液态玻璃 UI，支持暗亮双主题与简中 / 繁中 / EN / RU 四语）。
+**一键检测** IP详细信息 IP纯净(置信度) DNS信息等 为透明安全可审查的检测需求而生。适用于 **PHP 8.1+** IP 环境与纯净度检测站 可自部署在虚拟主机中。
 
 ## 运行要求
 - PHP 8.1+（启用 `curl` 扩展，出站强制 HTTPS + TLS 1.3 严格校验）
@@ -22,17 +22,6 @@ location ~* /(\.htaccess|README\.md)$ {
     return 403;
 }
 ```
-
-## 上线前需替换的占位配置
-- `index.php`：
-  - 主域名与多机随机分流：`PRIMARY`、`MIRRORS`（`MIRRORS` 为空数组时默认关闭分流）
-  - 品牌名、`title`、SVG 描边文案
-  - 页脚反馈邮箱：`admin@example.com`
-  - 页脚地区与法律说明、版权行：`© IPCheck 2027 www.example.com`
-  - 左下角交流群外链：`https://example.com/community`
-- `assets/js/detector.js`：四语 `pageTitle`、`tagline`、`footerLine1` 默认域名 `example.com`
-- `lib/SecureHttpClient.php`：`USER_AGENT` 中的站点标识与域名
-- `assets/favicon.svg`：站点图标文字
 
 ## 离线数据库与在线数据源
 本开源包不包含第三方离线数据库，下载与放置说明详见 `data/README.md`。不放置任何离线库时，后端仍可通过在线数据源正常运行。
