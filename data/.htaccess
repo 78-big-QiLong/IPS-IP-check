@@ -1,0 +1,7 @@
+# 禁止直接访问离线数据库与计数文件
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Deny from all
+</IfModule>

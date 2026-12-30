@@ -1,0 +1,13 @@
+# Runtime state & cache
+/data/counter.json
+/data/cache/
+
+# Local offline IP databases (download separately)
+/data/*.mmdb
+/data/*.MMDB
+/data/*.csv
+/data/*.xdb
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
