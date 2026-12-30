@@ -34,5 +34,16 @@ location ~* /(\.htaccess|README\.md)$ {
 - `lib/SecureHttpClient.php`：`USER_AGENT` 中的站点标识与域名
 - `assets/favicon.svg`：站点图标文字
 
-## 离线数据库
-本开源包不包含第三方离线数据库，详见 `data/README.md`。不放置任何离线库时，后端仍可通过在线 `api.ip.sb` 与 `rdap.org` 正常运行。
+## 离线数据库与在线数据源
+本开源包不包含第三方离线数据库，下载与放置说明详见 `data/README.md`。不放置任何离线库时，后端仍可通过在线数据源正常运行。
+
+### 在线数据源（运行时调用）
+- 地理位置 / 双栈 IP 探测：`https://api.ip.sb`（`/geoip/{ip}`、`api-ipv4.ip.sb`、`api-ipv6.ip.sb`）
+- RIR 注册机构与注册国家：`https://rdap.org/ip/{ip}`
+- DNS 泄露探测：`https://bash.ws`（前端直连）
+
+### 数据署名（Attribution）
+若自行下载并启用 IP2Location / IP2Proxy LITE 数据库，请按其 CC BY-SA 4.0 许可要求在页面显眼位置（如页脚或说明页）保留署名：
+- This site uses the IP2Proxy LITE database for proxy and VPN detection. https://www.ip2location.com
+- This site uses the IP2Location ASN LITE database for autonomous system lookup. https://www.ip2location.com
+- Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
